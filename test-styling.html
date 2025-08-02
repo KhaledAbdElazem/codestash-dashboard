@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS Test</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cyber-dark': '#0a0a0a',
+                        'cyber-blue': '#00d4ff',
+                        'cyber-pink': '#ff006e',
+                        'cyber-green': '#00ff88',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cyber-dark text-white min-h-screen flex items-center justify-center">
+    <div class="text-center">
+        <h1 class="text-4xl font-bold text-cyber-blue mb-4">Tailwind CSS Test</h1>
+        <p class="text-cyber-green">If you can see styled colors, Tailwind is working!</p>
+        <div class="mt-6 space-x-4">
+            <button class="px-4 py-2 bg-cyber-pink text-white rounded hover:bg-opacity-80">Pink Button</button>
+            <button class="px-4 py-2 bg-cyber-blue text-cyber-dark rounded hover:bg-opacity-80">Blue Button</button>
+        </div>
+    </div>
+</body>
+</html>
